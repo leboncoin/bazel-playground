@@ -1,0 +1,15 @@
+allow_manual_targets_sync: false
+derive_instrumentation_filter_from_targets: false
+index_all_files_in_directories: false
+shard_sync: false
+target_shard_size: 1000
+
+directories:
+  .
+
+derive_targets_from_directories: true
+
+# targets:
+#   //...
+
+import_depth: -1
