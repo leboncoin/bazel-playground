@@ -1,19 +1,22 @@
 ![Bazel logo](docs/img/bazel-logo.png)
 
-# bazel-playground - Intellij / go_source
+# bazel-playground - Intellij / import internal package with generated files
 
 ![build: Bazel](https://img.shields.io/badge/build-bazel-43a047)
 
-The goal of this environment is to test [Bazel Intellij plugin] for a [Go] project
-using a [go_test] and a [go_library] with embedded [go_source] rule containing:
+When we have a go_library Bazel rule with generated Go files and when this library
+is an internal library, then the IDE reports a false positive error:
 
-- Source files
-- Generated source files
-- Go dependencies.
+![use-internal-pkg-not-allowed](docs/img/use-internal-pkg-not-allowed.png).
 
-[Bazel Intellij plugin]: https://ij.bazel.build/
-[Go]: https://go.dev/
+Steps to reproduce:
 
-[go_source]: https://github.com/bazelbuild/rules_go/blob/master/docs/go/core/rules.md#go_source
-[go_test]: https://github.com/bazelbuild/rules_go/blob/master/docs/go/core/rules.md#go_test
-[go_library]: https://github.com/bazelbuild/rules_go/blob/master/docs/go/core/rules.md#go_library
+- Install [Bazel plugin](https://plugins.jetbrains.com/plugin/8609-bazel-for-intellij)
+- Launch Intellij IDEA UE / Goland + `Import Bazel Project` > Select your workspace location >
+  `Import project view file` > `.bazelproject` > Create
+- Open `foo/main.go`
+
+---
+
+- Bazel plugin issue: https://github.com/bazelbuild/intellij/issues/5901
+- Go plugin issue: https://youtrack.jetbrains.com/issue/GO-18274

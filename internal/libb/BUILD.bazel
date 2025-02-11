@@ -1,0 +1,8 @@
+load("@rules_go//go:def.bzl", "go_library")
+
+go_library(
+    name = "libb",
+    srcs = ["libb.go"],
+    importpath = "github.com/leboncoin/bazel-playground/internal/libb",
+    visibility = ["//foo:__pkg__"],
+)

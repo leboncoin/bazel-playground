@@ -12,3 +12,4 @@
 # Bazel files
 /bazel-*
 /.bazelrc.user
+/MODULE.bazel.lock

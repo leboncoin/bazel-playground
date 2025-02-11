@@ -1,0 +1,20 @@
+load("@rules_go//go:def.bzl", "go_library")
+
+genrule(
+    name = "gen",
+    outs = ["liba.go"],
+    cmd = """
+cat <<EOF > "$@"
+package liba
+
+func A() {}
+EOF
+""",
+)
+
+go_library(
+    name = "liba",
+    srcs = [":gen"],
+    importpath = "github.com/leboncoin/bazel-playground/internal/liba",
+    visibility = ["//foo:__pkg__"],
+)
