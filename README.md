@@ -11,3 +11,7 @@ Create a dedicated Git branch to setup your Bazel playground environment.
 
 - [java-coverage-spotbugs](../../tree/java-coverage-spotbugs): Minimal environment to reproduce an issue
   in a Java spotbugs test when using Bazel >= **6.2.0**.
+
+- [internal-package-not-allowed](../../tree/intellij-internal-import): Reproducible environment
+  with generated Go file inside an internal Go package. IDEA reports the false positive
+  `use of internal package is not allowed` warning.
