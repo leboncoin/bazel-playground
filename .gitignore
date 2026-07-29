@@ -13,3 +13,4 @@
 /bazel-*
 /.bazelrc.user
 /MODULE.bazel.lock
+/.bazelbsp/

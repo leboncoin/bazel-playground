@@ -1,6 +1,6 @@
 ![Bazel logo](docs/img/bazel-logo.png)
 
-# bazel-playground - Intellij / import internal package with generated files
+# bazel-playground - IntelliJ / import internal package with generated files
 
 ![build: Bazel](https://img.shields.io/badge/build-bazel-43a047)
 
@@ -11,9 +11,8 @@ is an internal library, then the IDE reports a false positive error:
 
 Steps to reproduce:
 
-- Install [Bazel plugin](https://plugins.jetbrains.com/plugin/8609-bazel-for-intellij)
-- Launch Intellij IDEA UE / Goland + `Import Bazel Project` > Select your workspace location >
-  `Import project view file` > `.bazelproject` > Create
+- Install [Bazel plugin](https://plugins.jetbrains.com/plugin/22977-bazel)
+- Launch IntelliJ IDEA Ultimate Edition / GoLand
 - Open `foo/main.go`
 
 ---
